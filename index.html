@@ -503,17 +503,7 @@
         .auth-box button:hover { background:#334155; }
         .auth-error { color:#ef4444; font-size:0.85rem; margin-top:0.75rem; display:none; font-family:Inter,sans-serif; }
     </style>
-    <div id="auth-gate">
-        <div class="auth-box">
-            <h1>Shipping Nowcast Dashboard</h1>
-            <div class="subtitle">Enter the password to continue</div>
-            <input type="password" id="auth-pw" placeholder="Password" autofocus
-                onkeydown="if(event.key==='Enter')document.getElementById('auth-btn').click()">
-            <button id="auth-btn" onclick="checkAuth()">Enter</button>
-            <div class="auth-error" id="auth-err">Incorrect password</div>
-        </div>
-    </div>
-    <div id="dashboard-content" style="display:none;">
+        <div id="dashboard-content">
     <script>
     async function checkAuth() {
         var pw = document.getElementById("auth-pw").value;
